@@ -1,0 +1,3 @@
+[submodule "external/nifty500-pit-data"]
+	path = external/nifty500-pit-data
+	url = https://github.com/ShubhN05/Nifty500_Pit_data.git
