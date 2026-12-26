@@ -1,3 +1,9 @@
 [submodule "external/nifty500-pit-data"]
 	path = external/nifty500-pit-data
 	url = https://github.com/ShubhN05/Nifty500_Pit_data.git
+[submodule "external/nifty-pit-universe"]
+	path = external/nifty-pit-universe
+	url = https://github.com/prathmeshgupta/nifty-pit-universe.git
+[submodule "external/india-index-pit-universe"]
+	path = external/india-index-pit-universe
+	url = https://github.com/marketcalls/india-index-pit-universe.git
